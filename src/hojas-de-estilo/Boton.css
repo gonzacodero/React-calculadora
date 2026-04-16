@@ -1,0 +1,40 @@
+.boton-contenedor {
+  height: 83px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 38px;
+  background-color: #282c34;
+  color: #61dafb;
+  border-radius: 8px;
+  margin: 4px;
+  cursor: pointer;
+  user-select: none;
+  flex: 1 1 0; /* Esto hace que los botones se distribuyan equitativamente */
+}
+
+.boton-contenedor:hover {
+  background-color: #61dafb;
+  color: #282c34;
+}
+
+.operador {
+  background-color: rgb(8, 77, 133);
+  color: goldenrod;
+}
+
+.operador:hover {
+  background-color: goldenrod;
+  color: rgb(8, 77, 133);
+}
+
+.numero {
+  background-color: #282c34;
+  color: #61dafb;
+}
+
+.numero:hover {
+  background-color: #61dafb;
+  color: #282c34;
+}
